@@ -185,6 +185,18 @@ footer {
   border: 1px solid var(--line);
 }
 
+.nav-links .quran-link {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+  box-shadow: 0 8px 18px rgba(15, 118, 110, 0.2);
+}
+
+.nav-links .quran-link:hover,
+.nav-links .quran-link:focus-visible {
+  background: #0b5f59;
+}
+
 .hero-grid {
   max-width: 1180px;
   margin: 0 auto;
