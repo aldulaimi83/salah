@@ -76,7 +76,7 @@ const CONTENT = {
       ["Takbir", "Raise your hands and say Allahu Akbar.", "This begins the prayer. After takbir, focus on salah and avoid playing or talking.", "Say it clearly and calmly.", "☝️"],
       ["Recite", "Recite Al-Fatiha and another short surah if you are learning.", "Start with quiet focus. If you are still memorizing, practice with a parent or teacher.", "Al-Fatiha is important in every rakah.", "📖"],
       ["Ruku", "Bow and say Subhana Rabbiyal Adheem.", "Keep your back calm and place your hands on your knees. Do not rush.", "Pause long enough to say the dhikr.", "🙇"],
-      ["Stand again", "Stand up and say Sami Allahu liman hamidah.", "Return to standing before going to sujood. This pause helps the prayer stay calm.", "Move step by step.", "🧍"],
+      ["Stand again", "Stand up saying Sami Allahu liman hamidah, then say Rabbana wa lakal hamd.", "Return to standing before going to sujood. This pause helps the prayer stay calm.", "Move step by step.", "🧍"],
       ["Sujood", "Go down in prostration and say Subhana Rabbiyal A'la.", "Your forehead, nose, hands, knees, and toes touch the ground. Sujood is a very special moment of closeness to Allah.", "Make dua in sujood when appropriate.", "🤲"],
       ["Sit", "Sit calmly between the two sujoods.", "Pause while sitting, then make the second sujood. Do not bounce quickly.", "Calm prayer is better prayer.", "🪑"],
       ["Finish", "End with tashahhud and salam to the right and left.", "At the end, say salam to finish the prayer. Ask Allah to accept your salah.", "Practice a little every day.", "🌙"],
@@ -136,7 +136,7 @@ const CONTENT = {
       ["تكبيرة الإحرام", "ارفع يديك وقل: الله أكبر.", "بهذه التكبيرة تبدأ الصلاة. بعدها ركز ولا تلعب ولا تتكلم.", "قلها بوضوح وهدوء.", "☝️"],
       ["القراءة", "اقرأ الفاتحة وما تيسر من القرآن.", "ابدأ بخشوع. إذا كنت تحفظ، تدرب مع الوالدين أو المعلم.", "الفاتحة مهمة في كل ركعة.", "📖"],
       ["الركوع", "اركع وقل: سبحان ربي العظيم.", "ضع يديك على الركبتين واثبت بهدوء ولا تستعجل.", "توقف قدر الذكر.", "🙇"],
-      ["القيام", "ارفع من الركوع وقل: سمع الله لمن حمده.", "ارجع واقفا قبل السجود. هذا يجعل الصلاة هادئة.", "انتقل خطوة خطوة.", "🧍"],
+      ["القيام", "ارفع من الركوع قائلا: سمع الله لمن حمده، ثم قل: ربنا ولك الحمد.", "ارجع واقفا قبل السجود. هذا يجعل الصلاة هادئة.", "انتقل خطوة خطوة.", "🧍"],
       ["السجود", "اسجد وقل: سبحان ربي الأعلى.", "تلامس الجبهة والأنف واليدان والركبتان وأطراف القدمين الأرض. السجود موضع قرب من الله.", "ادع في السجود بما يناسب.", "🤲"],
       ["الجلوس", "اجلس بهدوء بين السجدتين.", "توقف قليلا في الجلوس ثم اسجد السجدة الثانية ولا تستعجل.", "الصلاة الهادئة أفضل.", "🪑"],
       ["الختم", "اختم بالتشهد والسلام يمينا ويسارا.", "في النهاية سلّم لإنهاء الصلاة، واسأل الله أن يتقبل.", "تدرب قليلا كل يوم.", "🌙"],
@@ -194,7 +194,7 @@ CONTENT.es = {
     ["Takbir", "Levanta las manos y di Allahu Akbar.", "Así comienza la oración. Después concéntrate y no hables.", "Dilo claro y tranquilo.", "☝️"],
     ["Recita", "Recita Al-Fatiha y una surah corta si estás aprendiendo.", "Si todavía memorizas, practica con un adulto o maestro.", "Al-Fatiha es muy importante.", "📖"],
     ["Ruku", "Inclínate y di Subhana Rabbiyal Adheem.", "Pon las manos sobre las rodillas y no te apresures.", "Haz una pausa para el dhikr.", "🙇"],
-    ["Levántate", "Levántate y di Sami Allahu liman hamidah.", "Vuelve a estar de pie antes del sujood.", "Muévete paso a paso.", "🧍"],
+    ["Levántate", "Levántate diciendo Sami Allahu liman hamidah y luego di Rabbana wa lakal hamd.", "Vuelve a estar de pie antes del sujood.", "Muévete paso a paso.", "🧍"],
     ["Sujood", "Haz postración y di Subhana Rabbiyal A'la.", "Frente, nariz, manos, rodillas y dedos de los pies tocan el suelo.", "Sujood es un momento especial.", "🤲"],
     ["Siéntate", "Siéntate con calma entre los dos sujoods.", "Haz una pausa y luego realiza el segundo sujood.", "La oración tranquila es mejor.", "🪑"],
     ["Termina", "Termina con tashahhud y salam a derecha e izquierda.", "Pide a Allah que acepte tu salah.", "Practica un poco cada día.", "🌙"],
@@ -248,7 +248,7 @@ CONTENT.fr = {
     ["Takbir", "Lève les mains et dis Allahu Akbar.", "La prière commence. Ensuite, concentre-toi et ne parle pas.", "Dis-le clairement.", "☝️"],
     ["Réciter", "Récite Al-Fatiha et une courte sourate si tu apprends.", "Si tu mémorises encore, pratique avec un adulte ou enseignant.", "Al-Fatiha est très importante.", "📖"],
     ["Ruku", "Incline-toi et dis Subhana Rabbiyal Adheem.", "Place les mains sur les genoux et ne te dépêche pas.", "Fais une pause pour le dhikr.", "🙇"],
-    ["Se relever", "Relève-toi et dis Sami Allahu liman hamidah.", "Reviens debout avant le sujood.", "Avance étape par étape.", "🧍"],
+    ["Se relever", "Relève-toi en disant Sami Allahu liman hamidah, puis dis Rabbana wa lakal hamd.", "Reviens debout avant le sujood.", "Avance étape par étape.", "🧍"],
     ["Sujood", "Prosterne-toi et dis Subhana Rabbiyal A'la.", "Front, nez, mains, genoux et orteils touchent le sol.", "Le sujood est un moment spécial.", "🤲"],
     ["S'asseoir", "Assieds-toi calmement entre les deux sujoods.", "Fais une pause puis fais le deuxième sujood.", "Une prière calme est meilleure.", "🪑"],
     ["Finir", "Termine avec tashahhud et salam à droite puis à gauche.", "Demande à Allah d'accepter ta salah.", "Pratique un peu chaque jour.", "🌙"],
@@ -304,7 +304,7 @@ CONTENT.ur = {
     ["تکبیر", "ہاتھ اٹھا کر اللہ اکبر کہیں۔", "اس سے نماز شروع ہوتی ہے۔ پھر بات یا کھیل نہ کریں۔", "صاف اور آرام سے کہیں۔", "☝️"],
     ["قرات", "سورہ فاتحہ اور آسان سورت پڑھیں۔", "اگر حفظ کر رہے ہیں تو والدین یا استاد کے ساتھ مشق کریں۔", "فاتحہ ہر رکعت میں اہم ہے۔", "📖"],
     ["رکوع", "جھک کر سبحان ربی العظیم کہیں۔", "ہاتھ گھٹنوں پر رکھیں اور جلدی نہ کریں۔", "ذکر کے لیے ٹھہریں۔", "🙇"],
-    ["قیام", "اٹھ کر سمع اللہ لمن حمدہ کہیں۔", "سجدے سے پہلے سیدھے کھڑے ہوں۔", "قدم بہ قدم چلیں۔", "🧍"],
+    ["قیام", "سمع اللہ لمن حمدہ کہتے ہوئے اٹھیں، پھر ربنا ولک الحمد کہیں۔", "سجدے سے پہلے سیدھے کھڑے ہوں۔", "قدم بہ قدم چلیں۔", "🧍"],
     ["سجدہ", "سجدہ کریں اور سبحان ربی الاعلی کہیں۔", "پیشانی، ناک، ہاتھ، گھٹنے اور پاؤں زمین کو لگتے ہیں۔", "سجدہ خاص لمحہ ہے۔", "🤲"],
     ["بیٹھنا", "دو سجدوں کے درمیان آرام سے بیٹھیں۔", "تھوڑا ٹھہریں پھر دوسرا سجدہ کریں۔", "پرسکون نماز بہتر ہے۔", "🪑"],
     ["ختم", "تشہد اور دائیں بائیں سلام سے نماز ختم کریں۔", "اللہ سے نماز قبول کرنے کی دعا کریں۔", "روز تھوڑی مشق کریں۔", "🌙"],
@@ -360,7 +360,7 @@ CONTENT.tr = {
     ["Tekbir", "Ellerini kaldır ve Allahu Akbar de.", "Namaz böyle başlar. Sonra konuşma ve oyalanma.", "Açık ve sakin söyle.", "☝️"],
     ["Oku", "Fatiha'yı ve öğreniyorsan kısa bir sure oku.", "Ezberliyorsan bir büyükle veya öğretmenle çalış.", "Fatiha çok önemlidir.", "📖"],
     ["Rüku", "Eğil ve Subhana Rabbiyal Adheem de.", "Eller dizlerde olsun ve acele etme.", "Zikir için dur.", "🙇"],
-    ["Doğrul", "Ayağa kalk ve Sami Allahu liman hamidah de.", "Secdeye gitmeden önce ayakta dur.", "Adım adım hareket et.", "🧍"],
+    ["Doğrul", "Sami Allahu liman hamidah diyerek doğrul, sonra Rabbena ve lekel hamd de.", "Secdeye gitmeden önce ayakta dur.", "Adım adım hareket et.", "🧍"],
     ["Secde", "Secdeye git ve Subhana Rabbiyal A'la de.", "Alın, burun, eller, dizler ve ayak parmakları yere değer.", "Secde özel bir andır.", "🤲"],
     ["Otur", "İki secde arasında sakin otur.", "Kısa dur, sonra ikinci secdeyi yap.", "Sakin namaz daha güzeldir.", "🪑"],
     ["Bitir", "Tahiyyat ve sağ-sol selam ile bitir.", "Allah'tan namazını kabul etmesini iste.", "Her gün biraz çalış.", "🌙"],
@@ -397,69 +397,96 @@ function getContent(lang) {
   return { ...CONTENT.en, ...(CONTENT[lang] || {}) };
 }
 
-function humanStepIllustration(scene, title, icon) {
-  const BASE = "cute 3D cartoon Muslim child, round friendly face, big expressive eyes, warm smile, white prayer thobe, children's book 3D illustration style, soft warm lighting, no text, no watermark";
 
-  const prompts = {
-    intention: BASE + ", sitting calmly with eyes gently closed, hands resting on lap in intention pose, peaceful expression, soft indoor light, simple clean room",
-    hands:     BASE + ", washing both hands carefully under gentle running water at a bathroom sink, happy focused expression, water splashing, bright clean bathroom",
-    mouth:     BASE + ", rinsing mouth with cupped hands of clean water at bathroom sink, eyes softly closed, water droplets, bright bathroom",
-    nose:      BASE + ", gently cleaning nose with water at bathroom sink, careful gentle expression, soft bathroom lighting",
-    face:      BASE + ", washing face with both hands, refreshing water dripping down cheeks, eyes closed, bright clean bathroom",
-    arms:      BASE + ", washing forearms up to the elbows under running water, sleeves rolled up, happy smiling expression, bright bathroom",
-    head:      BASE + ", gently wiping wet hands over head in wudu motion, peaceful relaxed expression, clean bathroom",
-    ears:      BASE + ", carefully wiping ears with wet fingers, gentle careful expression, soft bathroom lighting",
-    feet:      BASE + ", washing feet in a small colorful basin or sink, sitting on a low stool, smiling happily, clean bright bathroom",
-    qiblah:    BASE + ", standing straight and calm on a colorful patterned prayer mat, hands relaxed at sides, focused serene expression, warm peaceful room",
-    takbir:    BASE + ", raising both hands up to ear level to begin prayer, joyful reverent expression, standing on colorful prayer mat, warm cozy room",
-    recite:    BASE + ", standing on colorful prayer mat with hands folded neatly on chest, eyes looking gently downward, peaceful concentration, soft warm lighting",
-    ruku:      BASE + ", bowing forward with both hands on knees in ruku position, back parallel to floor, colorful prayer mat below, respectful focused expression",
-    stand:     BASE + ", standing upright on colorful prayer mat after bowing, hands at sides, calm serene expression, warm peaceful room",
-    sujood:    BASE + ", in full prostration on colorful prayer mat, forehead touching ground, hands flat beside head, deeply peaceful serene expression",
-    sit:       BASE + ", sitting peacefully on colorful prayer mat with legs folded under, hands resting on knees, calm attentive expression, soft warm room",
-    salam:     BASE + ", turning head gently to the right while sitting on prayer mat finishing salah, happy relieved smile, warm peaceful cozy room",
-  };
+// Arabic words for steps that have a spoken phrase (same in every language).
+const SALAH_ARABIC = {
+  takbir: "اللَّهُ أَكْبَرُ",
+  ruku: "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+  stand: "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ · رَبَّنَا وَلَكَ الْحَمْدُ",
+  sujood: "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+  salam: "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+};
 
-  const SEEDS = {
-    intention:1001, hands:1002, mouth:1003, nose:1004, face:1005,
-    arms:1006, head:1007, ears:1008, feet:1009,
-    qiblah:2001, takbir:2002, recite:2003, ruku:2004,
-    stand:2005, sujood:2006, sit:2007, salam:2008,
-  };
+const FATIHA_URL = "https://quran.youooo.com/surahs/al-fatiha.html";
 
-  const prompt = prompts[scene] || (BASE + ", performing an Islamic prayer step");
-  const seed = SEEDS[scene] || 5000;
-  const url = "https://image.pollinations.ai/prompt/" + encodeURIComponent(prompt) + "?width=400&height=300&seed=" + seed + "&nologo=true&enhance=false&model=flux-schnell";
+const RAKAH_COUNTS = [2, 4, 4, 3, 4];
 
-  return `
-    <div class="demo-img-wrap">
-      <div class="demo-img-loader" id="loader-${scene}">
-        <span class="demo-loader-icon">${icon}</span>
-      </div>
-      <img
-        class="demo-illustration-img"
-        src="${url}"
-        alt="${title}"
-        loading="lazy"
-        onload="this.classList.add('loaded'); document.getElementById('loader-${scene}') && (document.getElementById('loader-${scene}').style.display='none');"
-        onerror="this.style.display='none';"
-      />
-    </div>
-  `;
+const EXTRA_TEXT = {
+  en: {
+    fatihaLink: "Learn Al-Fatiha",
+    rakahEyebrow: "Five daily prayers",
+    rakahTitle: "How many rakahs in each prayer?",
+    rakahNote: "These are the obligatory (fard) rakahs. One rakah is standing, ruku, and two sujoods. Ask your teacher about the extra sunnah prayers.",
+    prayerNames: ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"],
+  },
+  ar: {
+    fatihaLink: "تعلم سورة الفاتحة",
+    rakahEyebrow: "الصلوات الخمس",
+    rakahTitle: "كم ركعة في كل صلاة؟",
+    rakahNote: "هذه ركعات الفرض. الركعة الواحدة: قيام وركوع وسجدتان. اسأل معلمك عن السنن.",
+    prayerNames: ["الفجر", "الظهر", "العصر", "المغرب", "العشاء"],
+  },
+  es: {
+    fatihaLink: "Aprende Al-Fatiha",
+    rakahEyebrow: "Las cinco oraciones diarias",
+    rakahTitle: "¿Cuántos rakahs tiene cada oración?",
+    rakahNote: "Estos son los rakahs obligatorios (fard). Un rakah es estar de pie, ruku y dos sujoods. Pregunta a tu maestro por las oraciones sunnah extra.",
+    prayerNames: ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"],
+  },
+  fr: {
+    fatihaLink: "Apprends Al-Fatiha",
+    rakahEyebrow: "Les cinq prières du jour",
+    rakahTitle: "Combien de rakats dans chaque prière ?",
+    rakahNote: "Ce sont les rakats obligatoires (fard). Un rakat, c'est debout, ruku et deux sujoods. Demande à ton enseignant pour les prières sunna en plus.",
+    prayerNames: ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"],
+  },
+  ur: {
+    fatihaLink: "سورۃ الفاتحہ سیکھیں",
+    rakahEyebrow: "پانچ نمازیں",
+    rakahTitle: "ہر نماز میں کتنی رکعتیں ہیں؟",
+    rakahNote: "یہ فرض رکعتیں ہیں۔ ایک رکعت میں قیام، رکوع اور دو سجدے ہوتے ہیں۔ سنتوں کے بارے میں اپنے استاد سے پوچھیں۔",
+    prayerNames: ["فجر", "ظہر", "عصر", "مغرب", "عشاء"],
+  },
+  tr: {
+    fatihaLink: "Fatiha suresini öğren",
+    rakahEyebrow: "Beş vakit namaz",
+    rakahTitle: "Her namaz kaç rekât?",
+    rakahNote: "Bunlar farz rekâtlardır. Bir rekât kıyam, rükû ve iki secdeden oluşur. Sünnet namazları öğretmenine sor.",
+    prayerNames: ["Sabah", "Öğle", "İkindi", "Akşam", "Yatsı"],
+  },
+};
+
+function renderRakahs(lang) {
+  const text = { ...EXTRA_TEXT.en, ...(EXTRA_TEXT[lang] || {}) };
+  document.getElementById("rakahEyebrow").textContent = text.rakahEyebrow;
+  document.getElementById("rakahTitle").textContent = text.rakahTitle;
+  document.getElementById("rakahNote").textContent = text.rakahNote;
+  document.getElementById("rakahGrid").innerHTML = text.prayerNames
+    .map((name, i) => `<div class="rakah-card"><span class="rakah-name">${name}</span><span class="rakah-count">${RAKAH_COUNTS[i]}</span></div>`)
+    .join("");
 }
 
-function renderSteps(container, steps, scenes, content) {
+function renderSteps(container, steps, scenes, content, lang) {
+  const extra = { ...EXTRA_TEXT.en, ...(EXTRA_TEXT[lang] || {}) };
   container.innerHTML = steps
     .map(([title, text, detail, tip, icon], index) => {
       const scene = scenes[index] || "default";
+      const arabic = SALAH_ARABIC[scene] && scenes === SALAH_SCENES
+        ? `<p class="step-arabic" lang="ar" dir="rtl">${SALAH_ARABIC[scene]}</p>`
+        : "";
+      const fatiha = scene === "recite"
+        ? `<a class="step-link" href="${FATIHA_URL}">${extra.fatihaLink} →</a>`
+        : "";
       return `
         <article class="step-card">
-          <div class="demo-scene image-demo scene-${scene}" role="img" aria-label="${content.pictureLabel}: ${title}">
-            ${humanStepIllustration(scene, title, icon)}
+          <div class="demo-scene">
+            ${window.stepIllustration(scene, `${content.pictureLabel}: ${title}`)}
           </div>
           <div class="step-icon" aria-hidden="true">${icon}</div>
           <h3>${index + 1}. ${title}</h3>
           <p>${text}</p>
+          ${arabic}
+          ${fatiha}
           <div class="step-detail">
             <strong>${content.detailLabel}</strong>
             <span>${detail}</span>
@@ -485,8 +512,9 @@ function applyLanguage(lang) {
     }
   });
 
-  renderSteps(wuduSteps, content.wuduSteps || FALLBACK_STEPS.wuduSteps, WUDU_SCENES, content);
-  renderSteps(salahSteps, content.salahSteps || FALLBACK_STEPS.salahSteps, SALAH_SCENES, content);
+  renderSteps(wuduSteps, content.wuduSteps || FALLBACK_STEPS.wuduSteps, WUDU_SCENES, content, lang);
+  renderSteps(salahSteps, content.salahSteps || FALLBACK_STEPS.salahSteps, SALAH_SCENES, content, lang);
+  renderRakahs(lang);
   updateTracker();
   localStorage.setItem(LANGUAGE_KEY, lang);
 }
