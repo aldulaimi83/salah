@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Athan & Prayer Times, Qibla Compass, Tasbeeh | Salah YouOOO</title>
+  <meta name="description" content="Free athan app: accurate prayer times for your location, athan with notifications, Qibla compass to Makkah, and a digital tasbeeh. Works offline and installs to your home screen.">
+  <meta name="theme-color" content="#0d3532">
+  <link rel="canonical" href="https://salah.youooo.com/athan.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Athan">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta property="og:title" content="Athan & Prayer Times — Salah YouOOO">
+  <meta property="og:description" content="Prayer times for your location, athan alerts, Qibla compass and tasbeeh. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@500;700;800;900&display=swap">
+  <link rel="stylesheet" href="athan.css?v=1">
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee5fb9e3f71b42978e51f0560523c045"}'></script>
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="index.html" data-t="backLearn">← Learn Salah</a>
+    <div class="brand"><img src="icons/icon-192.png" alt=""><span data-t="appName">Athan</span></div>
+    <button type="button" class="lang" id="langBtn" aria-label="Language">ع</button>
+  </header>
+
+  <main>
+    <!-- PRAYER TIMES -->
+    <section class="panel" id="p-times" data-panel="times">
+      <div class="loc-row">
+        <button type="button" class="loc" id="locBtn"><span class="pin">📍</span><span id="locName" data-t="setLocation">Set your location</span></button>
+        <div class="dates"><span id="gDate"></span><span id="hDate"></span></div>
+      </div>
+
+      <div class="next card" id="nextCard">
+        <div class="next-label" data-t="nextPrayer">Next prayer</div>
+        <div class="next-name" id="nextName">—</div>
+        <div class="next-time" id="nextTime"></div>
+        <div class="countdown" id="countdown"></div>
+      </div>
+
+      <div class="welcome card" id="welcome" hidden>
+        <h2 data-t="welcomeTitle">Assalamu alaikum 👋</h2>
+        <p data-t="welcomeText">Choose your location to see today's prayer times. They update automatically wherever you are.</p>
+        <div class="btns">
+          <button type="button" class="primary" data-act="gps" data-t="useMyLocation">📍 Use my location</button>
+          <button type="button" class="ghost" data-act="search" data-t="searchCity">🔎 Search a city</button>
+        </div>
+      </div>
+
+      <ol class="times card" id="timesList"></ol>
+
+      <div class="alerts card" id="alertsCard">
+        <div>
+          <b data-t="alertsTitle">Athan alerts</b>
+          <p id="alertsText" data-t="alertsOff">Turn on alerts so the athan plays at each prayer time.</p>
+        </div>
+        <button type="button" class="primary" id="alertsBtn" data-t="turnOn">Turn on</button>
+      </div>
+      <p class="hint" data-t="openHint">Tip: tap the bell next to a prayer to choose athan 🔊, a silent notification 🔔 or nothing 🔕. The athan plays while this app is open; phones pause websites when they are locked, so keep it open (the screen can dim) for the athan.</p>
+    </section>
+
+    <!-- QIBLA -->
+    <section class="panel" id="p-qibla" data-panel="qibla" hidden>
+      <h1 class="title" data-t="qiblaTitle">Qibla direction</h1>
+      <p class="sub" id="qiblaInfo"></p>
+      <div class="compass-wrap">
+        <div class="pointer" aria-hidden="true">▲</div>
+        <div class="dial" id="dial">
+          <span class="cardinal n">N</span><span class="cardinal e">E</span><span class="cardinal s">S</span><span class="cardinal w">W</span>
+          <div class="ticks"></div>
+          <div class="kaaba" id="kaaba"><span>🕋</span></div>
+          <div class="qline" id="qline"></div>
+        </div>
+      </div>
+      <p class="qstatus" id="qStatus"></p>
+      <button type="button" class="primary wide" id="compassBtn" data-t="startCompass">🧭 Start compass</button>
+      <p class="hint" data-t="qiblaHint">Hold your phone flat, away from metal and magnets. Turn slowly until the Kaaba 🕋 reaches the arrow at the top.</p>
+    </section>
+
+    <!-- TASBEEH -->
+    <section class="panel" id="p-tasbeeh" data-panel="tasbeeh" hidden>
+      <div class="seg" id="tMode">
+        <button type="button" data-mode="after" data-t="afterPrayer">After prayer 33·33·34</button>
+        <button type="button" data-mode="free" data-t="freeCount">Free counter</button>
+      </div>
+      <div class="dhikr-chips" id="dhikrChips"></div>
+      <div class="dhikr-text">
+        <div class="ar" id="dAr"></div>
+        <div class="tr" id="dTr"></div>
+        <div class="mean" id="dMean"></div>
+      </div>
+      <button type="button" class="tap" id="tapBtn" aria-label="Count">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-bg" cx="60" cy="60" r="54"/><circle class="ring" id="ring" cx="60" cy="60" r="54"/></svg>
+        <span class="count" id="tCount">0</span>
+        <span class="target" id="tTarget"></span>
+      </button>
+      <div class="t-row">
+        <select id="tTargetSel" aria-label="Target">
+          <option value="33">33</option><option value="99">99</option><option value="100">100</option><option value="0">∞</option>
+        </select>
+        <button type="button" class="ghost" id="tReset" data-t="reset">↺ Reset</button>
+        <button type="button" class="ghost" id="tSound" aria-pressed="false">🔈</button>
+      </div>
+      <p class="t-total" id="tTotal"></p>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="panel" id="p-settings" data-panel="settings" hidden>
+      <h1 class="title" data-t="settings">Settings</h1>
+
+      <div class="card set">
+        <h3 data-t="location">Location</h3>
+        <p id="setLoc" class="muted"></p>
+        <label class="check"><input type="checkbox" id="autoLoc"> <span data-t="autoLoc">Update automatically from my phone's location</span></label>
+        <div class="btns">
+          <button type="button" class="primary" data-act="gps" data-t="useMyLocation">📍 Use my location</button>
+          <button type="button" class="ghost" data-act="search" data-t="searchCity">🔎 Search a city</button>
+        </div>
+      </div>
+
+      <div class="card set">
+        <h3 data-t="calc">Calculation</h3>
+        <label><span data-t="method">Method</span><select id="methodSel"></select></label>
+        <label><span data-t="asr">Asr time</span>
+          <select id="asrSel"><option value="standard" data-t="asrStd">Standard (Shafi'i, Maliki, Hanbali)</option><option value="hanafi" data-t="asrHanafi">Hanafi</option></select></label>
+        <label><span data-t="highLat">Far north / south</span>
+          <select id="hlSel"><option value="angle" data-t="hlAngle">Angle based (recommended)</option><option value="middle" data-t="hlMiddle">Middle of the night</option><option value="seventh" data-t="hlSeventh">One seventh of the night</option></select></label>
+        <p class="muted small" data-t="autoMethod">The method is chosen for your region automatically. Change it to match your local mosque.</p>
+        <details class="adjust">
+          <summary data-t="adjustTitle">Adjust minutes (to match your mosque)</summary>
+          <div id="adjustRows"></div>
+        </details>
+      </div>
+
+      <div class="card set">
+        <h3 data-t="athanSound">Athan sound</h3>
+        <label><span data-t="fajrVoice">Fajr athan</span><select id="fajrVoice"></select></label>
+        <label><span data-t="otherVoice">Other prayers</span><select id="otherVoice"></select></label>
+        <div class="btns">
+          <button type="button" class="ghost" id="testFajr" data-t="testFajr">▶ Test Fajr</button>
+          <button type="button" class="ghost" id="testOther" data-t="testOther">▶ Test athan</button>
+        </div>
+        <label><span data-t="volume">Volume</span><input type="range" id="vol" min="0" max="1" step="0.05"></label>
+      </div>
+
+      <div class="card set">
+        <h3 data-t="install">Install the app</h3>
+        <p class="muted" id="installText" data-t="installText">Add it to your home screen to open it like an app.</p>
+        <button type="button" class="primary" id="installBtn" hidden data-t="installBtn">⬇ Install</button>
+      </div>
+
+      <div class="card set credits">
+        <h3 data-t="credits">Credits</h3>
+        <p class="small muted">Athan recordings, each under a free licence: Ahmed Khalaf (CC BY 4.0, github.com/nandxorandor/Athan); Islamic Center Malmö, Fajr (CC BY 3.0); The Prophet's Mosque recording by ejaz215 (CC BY 3.0); Andrewler (CC BY-SA 4.0); “Beautiful adhan” by Adam-synagda (CC0) — Wikimedia Commons, prepared by andoria-adhan-content. Prayer times are calculated on your device; please follow your local mosque if it differs.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- now-playing bar -->
+  <div class="playing" id="playing" hidden>
+    <div><b id="playTitle"></b><span class="small" data-t="duaHint">After the athan, say the du'a for the Prophet ﷺ</span></div>
+    <button type="button" id="stopBtn" data-t="stop">■ Stop</button>
+  </div>
+
+  <!-- city search sheet -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-box">
+      <div class="sheet-head"><b data-t="searchCity">Search a city</b><button type="button" class="x" id="sheetClose" aria-label="Close">✕</button></div>
+      <input type="search" id="cityInput" autocomplete="off" placeholder="Austin, Baghdad, London…">
+      <ul class="results" id="results"></ul>
+    </div>
+  </div>
+
+  <nav class="tabs" aria-label="Sections">
+    <button type="button" data-tab="times" class="on"><span>🕌</span><b data-t="tabTimes">Prayer</b></button>
+    <button type="button" data-tab="qibla"><span>🧭</span><b data-t="tabQibla">Qibla</b></button>
+    <button type="button" data-tab="tasbeeh"><span>📿</span><b data-t="tabTasbeeh">Tasbeeh</b></button>
+    <button type="button" data-tab="settings"><span>⚙️</span><b data-t="tabSettings">Settings</b></button>
+  </nav>
+
+  <audio id="athanAudio" preload="none"></audio>
+  <script src="praytimes.js?v=1"></script>
+  <script src="athan.js?v=1"></script>
+</body>
+</html>

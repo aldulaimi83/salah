@@ -740,3 +740,28 @@ footer {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Link to the athan app */
+.athan-link {
+  background: #0d3532;
+  color: #f3dca0 !important;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+.athan-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+  max-width: 460px;
+  padding: 14px 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0d3532, #155e57);
+  color: #f3f1e8;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+.athan-card b { display: block; font-size: 1.1rem; color: #f3dca0; }
+.athan-card small { display: block; opacity: .85; }
+.athan-card-icon { font-size: 2rem; }
+.athan-card > span:last-child { margin-inline-start: auto; font-size: 1.4rem; }

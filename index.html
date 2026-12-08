@@ -17,6 +17,8 @@
   >
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <!-- Cloudflare Web Analytics -->
   <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee5fb9e3f71b42978e51f0560523c045"}'></script>
 </head>
@@ -39,6 +41,7 @@
         <a href="#wudu" data-i18n="navWudu">Wudu</a>
         <a href="#salah" data-i18n="navSalah">Salah</a>
         <a href="#practice" data-i18n="navPractice">Practice</a>
+        <a class="athan-link" href="athan.html">🕌 <span data-i18n="navAthan">Prayer times</span></a>
         <a class="quran-link" href="https://quran.youooo.com" data-i18n="navQuran">Open Quran</a>
       </div>
     </nav>
@@ -54,6 +57,11 @@
           <a class="primary-action" href="#wudu" data-i18n="startWudu">Start with Wudu</a>
           <a class="secondary-action" href="#salah" data-i18n="learnSalah">Learn Salah</a>
         </div>
+        <a class="athan-card" href="athan.html">
+          <span class="athan-card-icon">🕌</span>
+          <span><b data-i18n="athanCardTitle">Prayer times & athan</b><small data-i18n="athanCardText">Athan alerts, Qibla compass and tasbeeh for your location</small></span>
+          <span aria-hidden="true">→</span>
+        </a>
       </div>
 
       <aside class="language-card" aria-label="Language selector">
@@ -149,5 +157,6 @@
 
   <script src="illustrations.js"></script>
   <script src="script.js"></script>
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});</script>
 </body>
 </html>
